@@ -4053,7 +4053,7 @@
     "author": "SurprisedDuck",
     "repo": "surprisedduck/obsidian-orange-book-cloth",
     "screenshot": "screenshot.png",
-    "modes": ["dark"]
+    "modes": ["dark", "light"]
   },
   {
     "name": "Buisson",
